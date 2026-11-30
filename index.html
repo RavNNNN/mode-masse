@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#0d0a14">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="apple-mobile-web-app-title" content="Mode Masse">
+  <title>Mode Masse</title>
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="apple-touch-icon" href="icons/icon-180.png">
+  <link rel="icon" href="icons/icon-192.png">
+  <link rel="stylesheet" href="style.css">
+  <script src="logic.js" defer></script>
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <main id="view"></main>
+  <nav id="tabs" hidden>
+    <button data-a="tab" data-tab="qg"><span>🏠</span>QG</button>
+    <button data-a="tab" data-tab="mission"><span>🎯</span>Mission</button>
+    <button data-a="tab" data-tab="stats"><span>📈</span>Stats</button>
+    <button data-a="tab" data-tab="settings"><span>⚙️</span>Réglages</button>
+  </nav>
+  <div id="toast" role="status" aria-live="polite"></div>
+  <div id="fx" aria-live="assertive"></div>
+  <div id="sheet" hidden></div>
+</body>
+</html>
