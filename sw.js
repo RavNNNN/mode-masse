@@ -1,5 +1,5 @@
 // Change VERSION à chaque mise à jour du code pour que le téléphone récupère la nouvelle version.
-const VERSION = 'mode-masse-v1';
+const VERSION = 'pdm-v2';
 const FILES = ['./', 'index.html', 'style.css', 'logic.js', 'app.js', 'manifest.webmanifest',
   'icons/icon-180.png', 'icons/icon-192.png', 'icons/icon-512.png'];
 
